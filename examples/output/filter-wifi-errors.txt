@@ -1,0 +1,6 @@
+== examples/wifi-errors.log ==
+W (1000) wifi: wifi disconnected
+E (2000) wifi: wifi connection failed
+E (4000) wifi: wifi connection failed
+E (6000) wifi: wifi connection failed
+E (8000) wifi: wifi connection failed

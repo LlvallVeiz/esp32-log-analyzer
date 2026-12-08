@@ -1,0 +1,2 @@
+file,session,start_line,end_line,start_ms,end_ms,duration_ms,total_lines,parsed_logs,errors,warnings,infos,debugs,verboses,reset_code,reset_label,largest_gap_ms,error_rate_per_min,warning_rate_per_min
+examples/normal-voltread-mqtt.log,1,1,22,12,60000,59988,22,16,0,1,14,1,0,0x1,POWERON_RESET,15000,0.00,1.00

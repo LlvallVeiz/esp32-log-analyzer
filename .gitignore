@@ -1,0 +1,11 @@
+# Go build artifacts
+/esp32-log-analyzer
+*.exe
+*.test
+*.out
+coverage.out
+
+# Local editor/OS files
+.DS_Store
+.idea/
+.vscode/

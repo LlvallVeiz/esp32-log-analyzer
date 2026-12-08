@@ -1,0 +1,19 @@
+# SYNTHETIC EXAMPLE - generated for esp32-log-analyzer, not a real device capture
+ets Jul 29 2019 12:21:46
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+I (30) boot: synthetic wifi-error example starting
+I (250) wifi: wifi init
+W (1000) wifi: wifi disconnected
+E (2000) wifi: wifi connection failed
+E (4000) wifi: wifi connection failed
+E (6000) wifi: wifi connection failed
+E (8000) wifi: wifi connection failed
+
+I (notanumber) wifi: broken timestamp line
+I (12
+[0;32mI (9000) wifi: wifi connected to synthetic-ap[0m
+I (9500) esp_netif_handlers: sta ip: 192.168.1.52, mask: 255.255.255.0, gw: 192.168.1.1
+I (10000) mqtt: mqtt connected to synthetic broker
+W (20000) mqtt: mqtt disconnected
+I (21000) mqtt: mqtt connected to synthetic broker
+I (30000) app_main: recovered free heap: 198000

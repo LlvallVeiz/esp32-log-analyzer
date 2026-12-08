@@ -1,0 +1,9 @@
+== examples/wifi-errors.log ==
+[session 1 line 6 ts=1000] wifi_disconnected: wifi disconnected
+[session 1 line 7 ts=2000] repeated_error count=4: wifi connection failed
+[session 1 line 14 ts=9000] wifi_connected: wifi connected to synthetic-ap
+[session 1 line 15 ts=9500] wifi_ip ip=192.168.1.52: sta ip: 192.168.1.52, mask: 255.255.255.0, gw: 192.168.1.1
+[session 1 line 16 ts=10000] mqtt_connected: mqtt connected to synthetic broker
+[session 1 line 17 ts=20000] mqtt_disconnected: mqtt disconnected
+[session 1 line 18 ts=21000] mqtt_connected: mqtt connected to synthetic broker
+[session 1 line 19 ts=30000] heap_sample heap=198000: recovered free heap: 198000

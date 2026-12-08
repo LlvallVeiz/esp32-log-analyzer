@@ -1,0 +1,45 @@
+== examples/normal-voltread-mqtt.log ==
+Lines: 22 (parsed logs: 16, raw: 1, empty: 0, boot banners: 4, resets: 1, crashes: 0)
+Sessions: 1
+Uptime (sum of session durations): 59988 ms (59.988 s)
+Levels: E=0 W=1 I=14 D=1 V=0
+Error rate: 0.00/min, warning rate: 1.00/min
+Largest gap: 15000 ms (lines 20->21, session 1)
+Top tags:
+  voltread: 8
+  mqtt: 2
+  wifi: 2
+  app_main: 1
+  boot: 1
+  cpu_start: 1
+  esp_netif_handlers: 1
+Events: 5 (heap_sample=2, mqtt_connected=1, wifi_connected=1, wifi_ip=1)
+== examples/reboot-loop.log ==
+Lines: 32 (parsed logs: 19, raw: 1, empty: 0, boot banners: 5, resets: 5, crashes: 2)
+Sessions: 5
+Uptime (sum of session durations): 33051 ms (33.051 s)
+Levels: E=6 W=0 I=13 D=0 V=0
+Error rate: 10.89/min, warning rate: 0.00/min
+Largest gap: 28800 ms (lines 31->32, session 5)
+Top tags:
+  sensor: 6
+  app_main: 5
+  boot: 5
+  esp_netif_handlers: 1
+  mqtt: 1
+  wifi: 1
+Events: 8 (crash=2, heap_sample=1, mqtt_connected=1, reboot_loop=1, repeated_error=1, wifi_connected=1, wifi_ip=1)
+== examples/wifi-errors.log ==
+Lines: 19 (parsed logs: 13, raw: 3, empty: 1, boot banners: 1, resets: 1, crashes: 0)
+Sessions: 1
+Uptime (sum of session durations): 29970 ms (29.970 s)
+Levels: E=4 W=2 I=7 D=0 V=0
+Error rate: 8.01/min, warning rate: 4.00/min
+Largest gap: 10000 ms (lines 16->17, session 1)
+Top tags:
+  wifi: 7
+  mqtt: 3
+  app_main: 1
+  boot: 1
+  esp_netif_handlers: 1
+Events: 8 (heap_sample=1, mqtt_connected=2, mqtt_disconnected=1, repeated_error=1, wifi_connected=1, wifi_disconnected=1, wifi_ip=1)

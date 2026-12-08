@@ -1,0 +1,32 @@
+# SYNTHETIC EXAMPLE - generated for esp32-log-analyzer, not a real device capture
+ets Jul 29 2019 12:21:46
+rst:0x3 (SW_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+I (15) boot: synthetic reboot-loop example starting
+I (200) app_main: sensor init starting
+E (500) sensor: sensor init failed
+I (900) app_main: restarting
+ets Jul 29 2019 12:21:46
+rst:0x3 (SW_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+I (12) boot: synthetic reboot-loop example starting
+E (300) sensor: sensor init failed
+E (600) sensor: sensor init failed
+Guru Meditation Error: Core  0 panic'ed (LoadProhibited). Exception was unhandled.
+Backtrace: 0x400d0000:0x3ffb0000 0x400d1111:0x3ffb1111
+ets Jul 29 2019 12:21:46
+rst:0x3 (SW_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+I (18) boot: synthetic reboot-loop example starting
+E (350) sensor: sensor init failed
+I (750) app_main: restarting
+ets Jul 29 2019 12:21:46
+rst:0x3 (SW_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+I (14) boot: synthetic reboot-loop example starting
+E (320) sensor: sensor init failed
+E (640) sensor: sensor init failed
+I (880) app_main: restarting
+ets Jul 29 2019 12:21:46
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+I (20) boot: synthetic recovery session
+I (500) wifi: wifi connected to synthetic-ap
+I (800) esp_netif_handlers: sta ip: 192.168.1.51, mask: 255.255.255.0, gw: 192.168.1.1
+I (1200) mqtt: mqtt connected to synthetic broker
+I (30000) app_main: stable telemetry ok free heap: 205000
